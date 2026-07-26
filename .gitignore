@@ -1,0 +1,15 @@
+.venv/
+.matplotlib/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+
+# Downloaded survey responses are intentionally not versioned.
+data/raw/
+
+# Private participant-level outputs and serialized estimators.
+data/processed/
+results/model.joblib
+results/mds_sensitivity_sample.csv
+

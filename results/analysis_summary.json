@@ -1,0 +1,32 @@
+{
+  "raw_rows": 1433,
+  "raw_columns": 63,
+  "analysis_rows": 1146,
+  "self_employed_excluded": 287,
+  "cluster_input_questions": 21,
+  "one_hot_features": 78,
+  "pca_components_90pct": 38,
+  "pca_variance_retained": 0.90195631235852,
+  "pc1_variance": 0.1094154321111942,
+  "pc2_variance": 0.06291449311438392,
+  "selected_algorithm": "k-means",
+  "selected_k": 2,
+  "seed_stability_mean_ari": 0.9989546267429834,
+  "cluster_sizes": {
+    "1": 518,
+    "2": 628
+  },
+  "invalid_age_count": 4,
+  "normalized_gender_groups": 5,
+  "profile_indicators": 17,
+  "mds_sample_size": 400,
+  "mds_stress": 247153.5954589953,
+  "mds_normalized_stress_1": 0.3680149836216669,
+  "pca_2d_trustworthiness_k10": 0.7580180818538493,
+  "mds_2d_trustworthiness_k10": 0.7777880364109233,
+  "cluster_labels": {
+    "1": "Support-confident",
+    "2": "Support-concerned"
+  },
+  "random_seed": 20250726
+}

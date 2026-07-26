@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite the software and the OSMI dataset."
+title: "Workplace Mental-Health Climate Clustering"
+type: software
+authors:
+  - family-names: "Abdelmaksoud"
+    given-names: "Ahmed Sabry Sedik"
+version: 1.0.0
+date-released: 2026-07-26
+license: MIT
+repository-code: "https://github.com/ahmedsedeeek3/osmi-workplace-mental-health-clustering"
+preferred-citation:
+  type: dataset
+  title: "OSMI Mental Health in Tech Survey"
+  authors:
+    - name: "Open Sourcing Mental Illness Ltd"
+  year: 2017
+  doi: "10.6084/m9.figshare.5579458.v1"
+
